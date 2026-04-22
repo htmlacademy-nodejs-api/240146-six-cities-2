@@ -1,7 +1,7 @@
 # Личный проект «Шесть городов»
 
-* Студент: [Артем](https://up.htmlacademy.ru/nodejs-api-individual/2/user/240146).
-* Наставник: `Неизвестно`.
+- Студент: [Артем](https://up.htmlacademy.ru/nodejs-api-individual/2/user/240146).
+- Наставник: [Дмитрий](https://htmlacademy.ru/profile/id2696709).
 
 ---
 
